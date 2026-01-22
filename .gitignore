@@ -1,4 +1,8 @@
-
+Thumbs.db*
+.DS_Store
+HELP.md
+.gradle
+build/
 # Playwright
 node_modules/
 /test-results/
